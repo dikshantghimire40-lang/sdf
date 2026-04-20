@@ -10,7 +10,7 @@ CORS(app, resources={r"/*": {"origins": "*"}})
 # ========== CONFIGURATION ==========
 # URLs to keep awake (add all your Render URLs here)
 URLS_TO_KEEP_AWAKE = [
-    "",
+    "https://sdf-ommd.onrender.com/",
     "",
     "",
     "https://xfsfd.onrender.com/",
